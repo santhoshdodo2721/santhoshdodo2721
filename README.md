@@ -34,6 +34,13 @@
 
 <img src="./assets/terminal-divider.svg" width="100%" alt="divider" />
 
+### Selected work
+
+- **[CysLab](https://github.com/santhoshdodo2721/Cys-lab-portal-)**: A research-lab showcase and content portal with React, Node.js and MongoDB. The repository documents role-protected admin actions and a Docker Compose setup for the frontend, API and database.
+- **[Django-CRM responsible disclosure](https://github.com/Django-CRM/Django-CRM/security/advisories/GHSA-7p55-wj7g-mh8h#credits)**: Publicly credited for reporting a rate-limiting issue that the maintainers fixed in v1.14.5.
+
+I’m interested in **paid internships** in application security, defensive cybersecurity, DevOps and cloud infrastructure. Expected B.E. graduation: **May 2028**.
+
 ### `[ TECH STACK ]`
 
 
