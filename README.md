@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://santhoshdodo2721.github.io/S-NDY/"><img src="https://img.shields.io/badge/PORTFOLIO-S%40NDY-ff1744?style=for-the-badge&labelColor=0a0002" /></a>
-  <img src="https://img.shields.io/badge/STATUS-OPEN_TO_INTERNSHIPS-ff1744?style=for-the-badge&labelColor=0a0002" />
-  <img src="https://komarev.com/ghpvc/?username=santhoshdodo2721&style=for-the-badge&color=ff1744&labelColor=0a0002&label=VIEWS" />
+  <a href="https://santhoshdodo2721.github.io/S-NDY/"><img src="https://img.shields.io/badge/PORTFOLIO-S%40NDY-ff1744?style=for-the-badge&labelColor=0a0002" alt="Portfolio" /></a>
+  <img src="https://img.shields.io/badge/STATUS-OPEN_TO_INTERNSHIPS-ff1744?style=for-the-badge&labelColor=0a0002" alt="Open to internships" />
+  <img src="https://komarev.com/ghpvc/?username=santhoshdodo2721&style=for-the-badge&color=ff1744&labelColor=0a0002&label=VIEWS" alt="Profile views" />
 </p>
 
 <p align="center">
@@ -46,21 +46,21 @@ I’m interested in **paid internships** in application security, defensive cybe
 
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PYTHON-0a0002?style=for-the-badge&logo=python&logoColor=ff1744" />
-  <img src="https://img.shields.io/badge/C-0a0002?style=for-the-badge&logo=c&logoColor=ff1744" />
-  <img src="https://img.shields.io/badge/HTML-0a0002?style=for-the-badge&logo=html5&logoColor=ff1744" />
-  <img src="https://img.shields.io/badge/CSS-0a0002?style=for-the-badge&logo=css3&logoColor=ff1744" />
-  <img src="https://img.shields.io/badge/JAVASCRIPT-0a0002?style=for-the-badge&logo=javascript&logoColor=ff1744" />
-  <img src="https://img.shields.io/badge/GIT-0a0002?style=for-the-badge&logo=git&logoColor=ff1744" />
-    <img src="https://img.shields.io/badge/GITHUB-0a0002?style=for-the-badge&logo=github&logoColor=ff1744" />
+  <img src="https://img.shields.io/badge/PYTHON-0a0002?style=for-the-badge&logo=python&logoColor=ff1744" alt="Python" />
+  <img src="https://img.shields.io/badge/C-0a0002?style=for-the-badge&logo=c&logoColor=ff1744" alt="C" />
+  <img src="https://img.shields.io/badge/HTML-0a0002?style=for-the-badge&logo=html5&logoColor=ff1744" alt="HTML" />
+  <img src="https://img.shields.io/badge/CSS-0a0002?style=for-the-badge&logo=css3&logoColor=ff1744" alt="CSS" />
+  <img src="https://img.shields.io/badge/JAVASCRIPT-0a0002?style=for-the-badge&logo=javascript&logoColor=ff1744" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/GIT-0a0002?style=for-the-badge&logo=git&logoColor=ff1744" alt="Git" />
+    <img src="https://img.shields.io/badge/GITHUB-0a0002?style=for-the-badge&logo=github&logoColor=ff1744" alt="GitHub" />
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/KALI_LINUX-0a0002?style=for-the-badge&logo=kalilinux&logoColor=ff1744" />
-  <img src="https://img.shields.io/badge/BURP_SUITE-0a0002?style=for-the-badge&logo=burpsuite&logoColor=ff1744" />
-  <img src="https://img.shields.io/badge/WIRESHARK-0a0002?style=for-the-badge&logo=wireshark&logoColor=ff1744" />
-  <img src="https://img.shields.io/badge/NMAP-0a0002?style=for-the-badge&logo=nmap&logoColor=ff1744" />
-  <img src="https://img.shields.io/badge/GRAFANA-0a0002?style=for-the-badge&logo=grafana&logoColor=ff1744" />
-  <img src="https://img.shields.io/badge/PROMETHEUS-0a0002?style=for-the-badge&logo=prometheus&logoColor=ff1744" />
+  <img src="https://img.shields.io/badge/KALI_LINUX-0a0002?style=for-the-badge&logo=kalilinux&logoColor=ff1744" alt="Kali Linux" />
+  <img src="https://img.shields.io/badge/BURP_SUITE-0a0002?style=for-the-badge&logo=burpsuite&logoColor=ff1744" alt="Burp Suite" />
+  <img src="https://img.shields.io/badge/WIRESHARK-0a0002?style=for-the-badge&logo=wireshark&logoColor=ff1744" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/NMAP-0a0002?style=for-the-badge&logo=nmap&logoColor=ff1744" alt="Nmap" />
+  <img src="https://img.shields.io/badge/GRAFANA-0a0002?style=for-the-badge&logo=grafana&logoColor=ff1744" alt="Grafana" />
+  <img src="https://img.shields.io/badge/PROMETHEUS-0a0002?style=for-the-badge&logo=prometheus&logoColor=ff1744" alt="Prometheus" />
 </p>
 
 <img src="./assets/terminal-divider.svg" width="100%" alt="divider" />
@@ -68,7 +68,7 @@ I’m interested in **paid internships** in application security, defensive cybe
 ### `[ STATS & STREAK ]`
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=santhoshdodo2721&theme=radical&hide_border=true&background=0a0002&stroke=ff1744&ring=ff1744&fire=ff1744&currStreakLabel=ff1744&sideNums=ff5252&dates=ff5252" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=santhoshdodo2721&theme=radical&hide_border=true&background=0a0002&stroke=ff1744&ring=ff1744&fire=ff1744&currStreakLabel=ff1744&sideNums=ff5252&dates=ff5252" alt="GitHub contribution streak" />
 </p>
 
 <img src="./assets/terminal-divider.svg" width="100%" alt="divider" />
@@ -76,10 +76,10 @@ I’m interested in **paid internships** in application security, defensive cybe
 ### `[ CONNECT ]`
 
 <p align="center">
-  <a href="mailto:santhoshsivgom@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0a0002?style=for-the-badge&logo=gmail&logoColor=ff1744" /></a>
-  <a href="https://www.linkedin.com/in/santhosh-kumar-13a419338"><img src="https://img.shields.io/badge/LINKEDIN-0a0002?style=for-the-badge&logo=linkedin&logoColor=ff1744" /></a>
-  <a href="https://github.com/santhoshdodo2721"><img src="https://img.shields.io/badge/GITHUB-0a0002?style=for-the-badge&logo=github&logoColor=ff1744" /></a>
-  <a href="https://santhoshdodo2721.github.io/S-NDY/"><img src="https://img.shields.io/badge/PORTFOLIO-0a0002?style=for-the-badge&logo=googlechrome&logoColor=ff1744" /></a>
+  <a href="mailto:santhoshsivgom@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0a0002?style=for-the-badge&logo=gmail&logoColor=ff1744" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/santhosh-kumar-13a419338"><img src="https://img.shields.io/badge/LINKEDIN-0a0002?style=for-the-badge&logo=linkedin&logoColor=ff1744" alt="LinkedIn" /></a>
+  <a href="https://github.com/santhoshdodo2721"><img src="https://img.shields.io/badge/GITHUB-0a0002?style=for-the-badge&logo=github&logoColor=ff1744" alt="GitHub" /></a>
+  <a href="https://santhoshdodo2721.github.io/S-NDY/"><img src="https://img.shields.io/badge/PORTFOLIO-0a0002?style=for-the-badge&logo=googlechrome&logoColor=ff1744" alt="Portfolio" /></a>
 </p>
 
 <p align="center">
