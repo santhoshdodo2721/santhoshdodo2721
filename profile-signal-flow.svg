@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="330" viewBox="0 0 840 330">
+<title>Signal Flow: an animated infrastructure illustration</title>
+<desc>Mint and violet signal packets move through build, harden and observe nodes alongside a scrolling waveform. Decorative illustration, not live system data.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#08111e"/><stop offset="1" stop-color="#152039"/></linearGradient>
+ <linearGradient id="line" x2="1" y2="0"><stop stop-color="#65efd6"/><stop offset=".62" stop-color="#a4a5ff"/><stop offset="1" stop-color="#b7b3f9" stop-opacity=".35"/></linearGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#354762" stroke-width="1"/></pattern>
+ <clipPath id="frame"><rect x="1" y="1" width="838" height="328" rx="24"/></clipPath>
+ <clipPath id="tele"><rect x="427" y="237" width="360" height="55" rx="7"/></clipPath>
+ <style>
+  .label{font-family:ui-monospace,Consolas,monospace;fill:#b5c9e4;letter-spacing:1.35px}
+  .main{font-family:system-ui,sans-serif;font-weight:760;fill:#eff6ff;letter-spacing:-2px}
+  .pipe{fill:none;stroke:#646eac;stroke-width:2.2;stroke-linecap:round}
+  .small{font:700 12px ui-monospace,Consolas,monospace;fill:#e1ebff;text-anchor:middle}
+  .tile{fill:#1b2742;stroke:#657299;stroke-width:1.4}
+  .static{display:none}
+  .trace{animation:trace 5s linear infinite}
+  .sweep{animation:sweep 7s linear infinite}
+  .active-dots{animation:breathe 3s ease-in-out infinite}
+  @keyframes trace{to{transform:translateX(-120px)}}
+  @keyframes sweep{0%{transform:translateX(-50px);opacity:0}12%,88%{opacity:.55}100%{transform:translateX(362px);opacity:0}}
+  @keyframes breathe{50%{opacity:.42}}
+  @media (prefers-reduced-motion:reduce){.moving{display:none}.static{display:inline}.trace,.sweep,.active-dots{animation:none}}
+ </style>
+</defs>
+<rect x="1" y="1" width="838" height="328" rx="24" fill="url(#bg)" stroke="#485a7d" stroke-width="2"/>
+<g clip-path="url(#frame)">
+ <rect x="390" y="1" width="450" height="328" fill="url(#grid)" opacity=".45"/>
+ <path d="M390 48v237m0 6v16" fill="none" stroke="#354762" stroke-dasharray="3 6"/>
+ <path d="M41 59h758" stroke="#354762"/>
+ <circle cx="47" cy="35" r="4" fill="#65efd6"/><circle cx="63" cy="35" r="4" fill="#a4a5ff"/>
+ <text x="82" y="39" class="label" font-size="11">INFRASTRUCTURE / SECURITY</text>
+ <text x="794" y="39" text-anchor="end" class="label" font-size="11">SIGNAL FLOW</text>
+ <text x="45" y="111" class="label" font-size="13" fill="#65efd6">PORTFOLIO SYSTEM MAP</text>
+ <text x="43" y="177" class="main" font-size="58">Signal</text>
+ <text x="43" y="233" class="main" font-size="58">Flow<tspan fill="#65efd6">.</tspan></text>
+ <text x="45" y="273" class="label" font-size="12">DEVOPS / CYBERSECURITY / AWS BASICS</text>
+ <path class="pipe" d="M479 153H734 M479 185v19q0 17 17 17h223q15 0 15-17v-19"/>
+ <path d="M606 153v54" fill="none" stroke="#64769a" stroke-width="1.5" stroke-dasharray="4 4"/>
+ <g class="moving">
+  <circle r="5" fill="#74f7da"><animateMotion dur="4.8s" repeatCount="indefinite" path="M479 153H734"/></circle>
+  <circle r="4" fill="#b5b2ff"><animateMotion dur="4.8s" begin="-2.4s" repeatCount="indefinite" path="M479 153H734"/></circle>
+  <circle r="4.5" fill="#74f7da"><animateMotion dur="5.6s" begin="-1.3s" repeatCount="indefinite" path="M734 185v19q0 17-17 17H496q-17 0-17-17v-19"/></circle>
+  <circle r="3" fill="#f4e1a1"><animateMotion dur="5.6s" begin="-3.9s" repeatCount="indefinite" path="M734 185v19q0 17-17 17H496q-17 0-17-17v-19"/></circle>
+ </g>
+ <g class="static" fill="#74f7da"><circle cx="539" cy="153" r="4"/><circle cx="668" cy="221" r="4"/></g>
+ <g>
+  <rect x="432" y="119" width="94" height="68" rx="10" class="tile"/>
+  <path d="m467 137-7 7 7 7m20-14 7 7-7 7m-8-15-4 16" fill="none" stroke="#74f7da" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="479" y="174" class="small">BUILD</text>
+  <rect x="559" y="119" width="94" height="68" rx="10" class="tile"/>
+  <path d="M606 134q7 5 13 6v7q0 11-13 16-13-5-13-16v-7q6-1 13-6z" fill="none" stroke="#b5b2ff" stroke-width="2"/>
+  <path d="m601 148 4 4 7-8" fill="none" stroke="#b5b2ff" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="606" y="174" class="small">HARDEN</text>
+  <rect x="687" y="119" width="94" height="68" rx="10" class="tile"/>
+  <path d="M718 147h8l4-8 7 15 5-7h8" fill="none" stroke="#74f7da" stroke-width="2" stroke-linejoin="round"/>
+  <text x="734" y="174" class="small">OBSERVE</text>
+ </g>
+ <text x="429" y="101" class="label" font-size="11">ILLUSTRATED PIPELINE</text>
+ <g class="active-dots" fill="#74f7da"><circle cx="759" cy="97" r="2.5"/><circle cx="769" cy="97" r="2.5"/><circle cx="779" cy="97" r="2.5"/></g>
+ <rect x="427" y="237" width="360" height="55" rx="7" fill="#0e192c" stroke="#3e5274"/>
+ <g clip-path="url(#tele)">
+  <path d="M428 264h358" stroke="#354762" stroke-width="1" stroke-dasharray="3 5"/>
+  <path class="trace" d="M428 264h15l8-8 10 17 10-23 12 15 14 1 10-6 10 4h31h15l8-8 10 17 10-23 12 15 14 1 10-6 10 4h31h15l8-8 10 17 10-23 12 15 14 1 10-6 10 4h31h15l8-8 10 17 10-23 12 15 14 1 10-6 10 4h31" stroke="url(#line)" stroke-width="2.6" stroke-linejoin="round" fill="none"/>
+  <rect x="425" y="238" width="14" height="53" fill="#73ebce" opacity=".2" class="moving sweep"/>
+ </g>
+</g>
+</svg>

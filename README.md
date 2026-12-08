@@ -1,4 +1,4 @@
-<img src="./profile-cloud-lab.svg" width="100%" alt="" />
+<img src="./profile-signal-flow.svg" width="100%" alt="" />
 
 # Santhosh Kumar S
 
@@ -10,11 +10,9 @@ I’m pursuing a B.E. in Computer Science and Engineering (Cyber Security) at Sr
 
 **Open to paid internships and entry-level roles** in DevOps, cloud and infrastructure, DevSecOps, and defensive cybersecurity.
 
-**Lab map:** [Project bench](#selected-projects) · [Disclosure log](#responsible-disclosure) · [Toolbox](#tools-and-skills)
+**Explore:** [Projects](#selected-projects) · [Disclosure](#responsible-disclosure) · [Skills](#tools-and-skills)
 
 ## Selected projects
-
-*The project bench*
 
 **[CysLab Research Portal](https://github.com/santhoshdodo2721/Cys-lab-portal-)**  
 A lab showcase with public browsing and an admin-only content dashboard. React, Express, MongoDB, and Docker Compose.
@@ -30,11 +28,7 @@ An early team prototype for visualizing cloud identity and permission relationsh
 
 [See all portfolio projects](https://santhoshdodo2721.github.io/S-NDY/#projects) · [LeetCode practice repository](https://github.com/santhoshdodo2721/Problem-solving-leetcode)
 
-<img src="./profile-lab-strip.svg" width="100%" alt="" />
-
 ## Responsible disclosure
-
-*The disclosure log*
 
 - **Django-CRM · `GHSA-7p55-wj7g-mh8h`** — Credited reporter on a published advisory. Fixed in **v1.14.5**.
 - **InvoicePlane · `GHSA-w6fv-2f29-rc6g`** — Public maintainer credit. Advisory publication is not confirmed here.
@@ -42,8 +36,6 @@ An early team prototype for visualizing cloud identity and permission relationsh
 [Disclosure records and publication status](https://santhoshdodo2721.github.io/S-NDY/security-disclosures.html)
 
 ## Tools and skills
-
-*The toolbox*
 
 - **Infrastructure:** Linux, Git and GitHub, Docker Compose, Ansible, Cloud (AWS) fundamentals
 - **Observability:** Prometheus and Grafana
