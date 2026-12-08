@@ -1,44 +1,54 @@
-<img src="./profile-robotics-workshop.svg" width="100%" alt="A fictional engineer guides two industrial robots at an electronics workbench." />
+# Hi, I’m Santhosh Kumar S 👋
 
-# Santhosh Kumar S
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=21&amp;pause=1000&amp;color=58A6FF&amp;vCenter=true&amp;width=760&amp;height=46&amp;repeat=false&amp;lines=Cybersecurity+student;DevOps+and+infrastructure+automation;Learning+AWS+cloud+fundamentals" width="760" alt="" />
 
-**Cybersecurity student · DevOps · Cloud (AWS) fundamentals**
+**Cybersecurity student · DevOps and infrastructure automation · Cloud (AWS) fundamentals**
 
-[Portfolio](https://santhoshdodo2721.github.io/S-NDY/) · [Security disclosures](https://santhoshdodo2721.github.io/S-NDY/security-disclosures.html) · [LinkedIn](https://www.linkedin.com/in/santhosh-kumar-13a419338)
+## 👨‍💻 About Me
 
-I’m pursuing a B.E. in Computer Science and Engineering (Cyber Security) at Sri Shakthi Institute of Engineering and Technology, with expected graduation in **May 2028**. I build projects that make infrastructure easier to operate and applications easier to secure.
+- 🎓 B.E. Computer Science and Engineering (Cyber Security) at Sri Shakthi Institute of Engineering and Technology. Expected graduation: **May 2028**.
+- 🛠️ I build lab projects for infrastructure automation, application security, and service reliability.
+- 🔎 I contribute to open-source security through responsible disclosure.
+- 💼 Open to **paid internships and entry-level roles** in DevOps, DevSecOps, cloud infrastructure, and defensive cybersecurity.
 
-**Open to paid internships and entry-level roles** in DevOps, cloud and infrastructure, DevSecOps, and defensive cybersecurity.
+## 🌐 Socials
 
-**Explore:** [Projects](#selected-projects) · [Disclosure](#responsible-disclosure) · [Skills](#tools-and-skills)
+[![Portfolio](https://img.shields.io/badge/Portfolio-155AA8?style=for-the-badge)](https://santhoshdodo2721.github.io/S-NDY/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/santhosh-kumar-13a419338)
+[![Email](https://img.shields.io/badge/Email-A13D30?style=for-the-badge&logo=gmail&logoColor=white)](mailto:santhoshsivgom@gmail.com)
+[![LeetCode Practice](https://img.shields.io/badge/LeetCode%20Practice-9A5800?style=for-the-badge&logo=leetcode&logoColor=white)](https://github.com/santhoshdodo2721/Problem-solving-leetcode)
 
-## Selected projects
+## 💻 Tech Stack
 
-**[CysLab Research Portal](https://github.com/santhoshdodo2721/Cys-lab-portal-)**  
-A lab showcase with public browsing and an admin-only content dashboard. React, Express, MongoDB, and Docker Compose.
+**Infrastructure & cloud**  
+![Linux](https://img.shields.io/badge/Linux-363B44?style=flat-square&logo=linux&logoColor=F7C948) ![Git](https://img.shields.io/badge/Git-A23824?style=flat-square&logo=git&logoColor=white) ![Docker Compose](https://img.shields.io/badge/Docker%20Compose-1366A3?style=flat-square&logo=docker&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible-842A38?style=flat-square&logo=ansible&logoColor=white) ![AWS Fundamentals](https://img.shields.io/badge/AWS%20Fundamentals-624018?style=flat-square)
 
-**[Ansible Infrastructure Dashboard](https://github.com/santhoshdodo2721/Ansible)**  
-A Flask dashboard for managing lab hosts and validating configuration changes with Ansible check mode.
+**Observability**  
+![Prometheus](https://img.shields.io/badge/Prometheus-A13624?style=flat-square&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-955320?style=flat-square&logo=grafana&logoColor=white)
 
-**[Gremlin — Resilience Lab](https://github.com/santhoshdodo2721/Gremlin)**  
-A Go and Docker lab project for measuring how a service recovers from controlled failures. Prometheus and Grafana visualize recovery. In development.
+**Programming & security**  
+![Python](https://img.shields.io/badge/Python-295780?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-29262B?style=flat-square&logo=javascript&logoColor=F7DF1E) ![OWASP](https://img.shields.io/badge/OWASP-51418B?style=flat-square&logo=owasp&logoColor=white) ![Networking](https://img.shields.io/badge/Networking-325D62?style=flat-square)
 
-**Team30 — Cloud Permission Risk Visualizer**  
-An early team prototype for visualizing cloud identity and permission relationships during access reviews.
+## 🚀 Selected Projects
 
-[See all portfolio projects](https://santhoshdodo2721.github.io/S-NDY/#projects) · [LeetCode practice repository](https://github.com/santhoshdodo2721/Problem-solving-leetcode)
+| Project | What it does |
+| --- | --- |
+| [CysLab Research Portal](https://github.com/santhoshdodo2721/Cys-lab-portal-) | Lab showcase with public browsing and an admin-only content dashboard, built with React, Express, MongoDB, and Docker Compose. |
+| [Ansible Infrastructure Dashboard](https://github.com/santhoshdodo2721/Ansible) | Flask dashboard for managing lab hosts and validating configuration changes with Ansible check mode. |
+| [Gremlin: Resilience Lab](https://github.com/santhoshdodo2721/Gremlin) | Go and Docker lab for observing recovery after controlled failures, with Prometheus and Grafana. In development. |
+| Team30: Cloud Permission Risk Visualizer | Early team prototype for visualizing cloud identity and permission relationships during access reviews. |
 
-## Responsible disclosure
+[See all portfolio projects](https://santhoshdodo2721.github.io/S-NDY/#projects)
 
-- **Django-CRM · `GHSA-7p55-wj7g-mh8h`** — Credited reporter on a published advisory. Fixed in **v1.14.5**.
-- **InvoicePlane · `GHSA-w6fv-2f29-rc6g`** — Public maintainer credit. Advisory publication is not confirmed here.
+## 🛡️ Responsible Disclosure
+
+| Project | Public attribution |
+| --- | --- |
+| Django-CRM | Credited reporter on [`GHSA-7p55-wj7g-mh8h`](https://github.com/Django-CRM/Django-CRM/security/advisories/GHSA-7p55-wj7g-mh8h#credits). Fixed in **v1.14.5**. |
+| InvoicePlane | Public maintainer credit for `GHSA-w6fv-2f29-rc6g`. Full advisory publication is not confirmed here. |
 
 [Disclosure records and publication status](https://santhoshdodo2721.github.io/S-NDY/security-disclosures.html)
 
-## Tools and skills
+## 📊 GitHub Activity
 
-- **Infrastructure:** Linux, Git and GitHub, Docker Compose, Ansible, Cloud (AWS) fundamentals
-- **Observability:** Prometheus and Grafana
-- **Application and security:** Python, JavaScript, network security fundamentals, OWASP, and responsible disclosure
-
-[Email](mailto:santhoshsivgom@gmail.com) · [GitHub contributions](https://github.com/santhoshdodo2721?tab=overview)
+[View my contribution history](https://github.com/santhoshdodo2721?tab=overview) or [browse my public repositories](https://github.com/santhoshdodo2721?tab=repositories).
