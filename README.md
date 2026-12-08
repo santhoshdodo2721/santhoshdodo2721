@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=22&amp;duration=1450&amp;pause=160&amp;color=BBD4FF&amp;background=142243&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=84&amp;repeat=false&amp;lines=Security+engineering;Infrastructure+automation;Build+secure.+Operate+reliably." width="760" alt="" />
+</p>
+
 # Santhosh Kumar S
 
 **Cybersecurity student · DevOps · Cloud (AWS) fundamentals**
