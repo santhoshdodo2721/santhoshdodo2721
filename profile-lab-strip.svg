@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="155" viewBox="0 0 840 155">
+<title>Three animated comic panels: build, protect, observe</title>
+<style>
+  .ink{stroke:#202b38;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+  .label{fill:#202b38;font:800 17px system-ui,sans-serif;letter-spacing:4px;text-anchor:middle}
+  @media (prefers-reduced-motion:no-preference){
+    .cursor{animation:arrival 2.8s .1s ease-out 1}
+    .check{stroke-dasharray:38;animation:draw 2s .25s ease-in-out 1}
+    .pulse{stroke-dasharray:125;animation:draw 2.8s .2s ease-in-out 1}
+  }
+  @keyframes draw{from{stroke-dashoffset:125}to{stroke-dashoffset:0}}
+  @keyframes arrival{0%{opacity:.25;transform:translateY(9px)}40%,100%{opacity:1;transform:translateY(0)}}
+</style>
+<rect x="11" y="12" width="254" height="136" rx="16" fill="#202b38"/>
+<rect x="291" y="12" width="254" height="136" rx="16" fill="#202b38"/>
+<rect x="571" y="12" width="254" height="136" rx="16" fill="#202b38"/>
+<rect x="6" y="6" width="254" height="136" rx="16" fill="#ffe1a0" class="ink"/>
+<rect x="286" y="6" width="254" height="136" rx="16" fill="#ccead6" class="ink"/>
+<rect x="566" y="6" width="254" height="136" rx="16" fill="#f7cac2" class="ink"/>
+<rect x="87" y="28" width="90" height="65" rx="10" fill="#fffaf0" class="ink"/>
+<path d="M88 43h87m-66 14 11 11-11 11" class="ink" fill="none"/>
+<path class="cursor ink" d="M134 79h20" fill="none"/>
+<path d="M412 24q16 11 34 14v23q0 27-34 38-34-11-34-38V38q18-3 34-14Z" fill="#fffaf0" class="ink"/>
+<path class="check ink" d="m398 60 9 9 19-20" fill="none"/>
+<rect x="644" y="29" width="98" height="65" rx="14" fill="#fffaf0" class="ink"/>
+<path d="M650 65h84" stroke="#b8c3b7" stroke-width="2"/>
+<path class="pulse ink" d="M653 65h17l7-14 12 30 10-27 9 11h24" fill="none"/>
+<text x="135" y="125" class="label">BUILD</text>
+<text x="414" y="125" class="label">PROTECT</text>
+<text x="694" y="125" class="label">OBSERVE</text>
+</svg>
