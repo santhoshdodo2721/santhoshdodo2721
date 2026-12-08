@@ -1,8 +1,12 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=22&amp;duration=1450&amp;pause=160&amp;color=BBD4FF&amp;background=142243&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=84&amp;repeat=false&amp;lines=Security+engineering;Infrastructure+automation;Build+secure.+Operate+reliably." width="760" alt="" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0%3A0B1530%2C55%3A154776%2C100%3A127C85&amp;height=200&amp;section=header&amp;text=Santhosh%20Kumar%20S&amp;fontSize=48&amp;fontColor=F0F9FF&amp;fontAlignY=39&amp;animation=fadeIn&amp;desc=SECURITY%20%20%2F%20%20INFRASTRUCTURE%20%20%2F%20%20CLOUD&amp;descSize=15&amp;descAlignY=61" width="100%" alt="" />
 </p>
 
 # Santhosh Kumar S
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira%20Code&amp;size=22&amp;duration=1450&amp;pause=250&amp;color=BAF7ED&amp;background=0B1830&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=62&amp;repeat=false&amp;lines=%3E%20Automate%20infrastructure%3B%3E%20Build%20for%20recovery%3B%3E%20Document%20security%20findings" width="760" alt="" />
+</p>
 
 **Cybersecurity student · DevOps · Cloud (AWS) fundamentals**
 
@@ -11,6 +15,8 @@
 I’m pursuing a B.E. in Computer Science and Engineering (Cyber Security) at Sri Shakthi Institute of Engineering and Technology, with expected graduation in **May 2028**. I build projects that make infrastructure easier to operate and applications easier to secure.
 
 **Open to paid internships and entry-level roles** in DevOps, cloud and infrastructure, DevSecOps, and defensive cybersecurity.
+
+**On this page:** [Projects](#selected-projects) · [Disclosure](#responsible-disclosure) · [Skills](#tools-and-skills)
 
 ## Selected projects
 
@@ -42,3 +48,7 @@ An early team prototype for visualizing cloud identity and permission relationsh
 - **Application and security:** Python, JavaScript, network security fundamentals, OWASP, and responsible disclosure
 
 [Email](mailto:santhoshsivgom@gmail.com) · [GitHub contributions](https://github.com/santhoshdodo2721?tab=overview)
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0%3A0B1530%2C55%3A154776%2C100%3A127C85&amp;height=94&amp;section=footer" width="100%" alt="" />
+</p>
