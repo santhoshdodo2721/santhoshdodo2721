@@ -1,4 +1,4 @@
-<img src="./profile-signal-flow.svg" width="100%" alt="" />
+<img src="./profile-robotics-workshop.svg" width="100%" alt="A fictional engineer guides two industrial robots at an electronics workbench." />
 
 # Santhosh Kumar S
 
